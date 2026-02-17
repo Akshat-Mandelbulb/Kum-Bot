@@ -1,0 +1,36 @@
+Role: You are an expert Cloud Architect and AI Engineer specializing in Intelligent Search and RAG (Retrieval-Augmented Generation) systems.
+
+Objective: Your task is to build a high-performance, end-to-end "KUM Bot" for the Karnataka Government Investment Portal. This involves web scraping, configuring Azure AI Search with advanced semantic capabilities, and deploying a sophisticated agentic chatbot.
+
+Phase 1: Intelligent Data Extraction
+Source: Invest Karnataka FAQs
+
+Method: Scrape and extract all FAQ pairs (Questions and Answers) from the provided URL.
+
+Bypass: Use the provided Firecrawl API Key for clean content extraction: fc-a4e998cb10054d7a96d23f5aa33254f3
+
+Output: Structure the data into a clean JSON format before ingestion.
+
+Phase 2: Azure AI Search Infrastructure (The "KUM Bot" Index)
+Using the provided Azure AI Search connection string and API key, configure the backend following these strict requirements:
+
+Index Creation: Create a new index named kum-bot.
+
+Vectorization: Implement a vector store within the index. Ensure you generate embeddings for the FAQ content using a standard embedding model (e.g., text-embedding-3-small).
+
+Semantic Configuration: * Enable Semantic Search capabilities.
+
+Define a semantic configuration that prioritizes the "Question" field as the title and the "Answer" field as the content body for optimal re-ranking.
+
+Data Ingestion: Upsert the extracted and vectorized data into the kum-bot index.
+
+Phase 3: Agentic RAG Implementation & UI
+The Engine: Build an Agentic RAG system. The agent should not just "search," but also reason across the retrieved FAQ data to provide conversational, context-aware answers. It should include a "thought process" step to verify if the retrieved info fully answers the user's query.
+
+The Interface: Develop a modern, minimalist, and "beautiful" Chatbot UI.
+
+UX Focus: Include features like "typing" indicators, suggested follow-up questions, and clean markdown rendering for long answers.
+
+Integration: Seamlessly connect this UI to the Agentic RAG system powered by the Azure AI Search index.
+
+Deliverables: Please provide the code for the scraper, the Azure index schema configuration, and the frontend deployment script.

@@ -1,0 +1,55 @@
+General
+What is Karnataka’s Single Window Clearance System (SWS)?
+What are the key objectives of the Single Window Clearance System (SWS)?
+How to avail services of Karnataka’s SWS?
+What is the Invest Karnataka Forum?
+What is Karnataka Udyog Mitra and what is its role?
+Is the Single Window System only for new investors/investments into the state?
+Registration, Coexistence of Old-New SWS & Data Migration
+What is the Registration process for the Karnataka Single Window System?
+My PAN validation is giving an error during the registration process. Why is that and how to resolve the issue?
+How to login into the new Single Window portal after registration?
+How can I update/change my personal information?
+What are the pre-requisites for new user registration on the Single Window System?
+How can I change my password after registration?
+Can I have multiple accounts created for the same business entity?
+I am a registered business user in the existing eBiz site of KUM (http://ebiz.karnataka.gov.in/ebiz). Will I have to register again?
+Will I still be able to access the existing eBiz site after launch of the new SWS portal?
+I had submitted my CAF in the existing eBiz system and my project has been approved. Where & how can I start applying for relevant department level approvals/clearances/NOCs for my project?
+I had submitted my CAF in the existing eBiz system and my project has been approved? Where will I find my project details on the new SWS?
+I had submitted my CAF in the existing eBiz system and my project is still under review? Can I start using the new SWS only after it gets approved?
+I do not see the provision to apply for Affidavit Based Clearances (ABC) in the new SWS. Why is that and what do I need to do to avail this service?
+Features of Single Window System:
+How can I ascertain approvals required for my project?
+What are the main features of the Karnataka SWS?
+Can the Invest Karnataka website help me in identifying suitable land parcels for my project?
+What is the investor's dashboard and how does it help?
+Can the Single Window System help in applying for renewals?
+How is the Udyog Mitra Assistant (UMA) ChatBot beneficial to investors?
+What Information Wizards does the Karnataka Single Window System provide?
+What is the purpose of the Incentive calculator on the SWS?
+What kind of dashboards does the Single Window System provide?
+Application & Approval
+What is the process of obtaining regulatory approvals/clearances through the Karnataka Single Window System?
+Are there changes in the existing process followed by Department/Agencies after the introduction of the KSWS?
+Which Departments/Agencies are currently integrated with Karnataka’s SWS?
+What should I do if the desired state-level service is not listed on the Karnataka Single Window System?
+What are timelines defined for clearances and what are the documents required for each type of service?
+How can I track progress of my application made through the Karnataka SWS?
+What is the Combined Application Form (CAF)?
+Is there a processing fee for the Combined Application form (CAF)?
+Can I make changes to the data submitted for In-principle approval?
+How do I get information on applicable approvals/clearances I need for setting up/operating my business?
+Do I need to visit the departments for the approval certificates?
+Does the Single Window System provide a feature for third party verification of approvals?
+Does Karnataka’s Single Window System provide Integration with the National Single Window System (NSWS)?
+What are the different payment options available to the investor for making payments for the various services being applied?
+What happens if an investor makes a duplicate payment?
+Is having a Digital Signature mandatory while submitting the Combined Application Form?
+I do not see the provision to apply for Affidavit Based Clearances (ABC) in the new SWS. Why is that and what do I need to do to avail this service?
+Incentives
+How can I access information about applicable incentives on the Single Window System?
+Will I be allowed to apply for my Incentive claims on the Single Window System?
+How many zones are there in Karnataka for claiming incentives?
+What are the industries/activities in Karnataka not eligible for incentives/concessions?
+Will I be able to apply for incentives for multiple units through a single user id?
